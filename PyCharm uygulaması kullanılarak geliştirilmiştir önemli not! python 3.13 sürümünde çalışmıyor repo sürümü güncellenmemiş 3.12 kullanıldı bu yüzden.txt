@@ -1,0 +1,3 @@
+PyCharm uygulaması kullanılarak geliştirilmiştir önemli not! python 3.13 sürümünde çalışmıyor repo sürümü güncellenmemiş 3.12 kullanıldı bu yüzden
+indirme linki:
+https://www.mediafire.com/file/axxodau3m7dpiyu/20211129076_proje.zip
